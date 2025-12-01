@@ -1,6 +1,7 @@
 import axios from 'axios';
 
-const backendUrl = 'http://localhost:3000/api/vocabs/';
+// const backendUrl = 'http://localhost:3000/api/vocabs/';
+const backendUrl = 'https://vocab-be.onrender.com/api/vocabs/';
 
 export const viewAllVocabs = async () => {
     try {
